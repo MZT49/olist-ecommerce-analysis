@@ -97,7 +97,7 @@ Joined `order_items`, `products`, `product_category_name_translation` and `order
 
 ## Recommendation
 
-See [`docs/recommendation.md`](docs/recommendation.md) for full findings, root‑cause analysis, and concrete action steps.  
+See [`recommendation.md`](recommendation.md) for full findings, root‑cause analysis, and concrete action steps.  
 The core takeaway: **fix delivery promises before changing products or prices**.
 
 ---
@@ -135,4 +135,4 @@ All analysis is contained in [`queries/ecommerce_analysis.sql`](queries/ecommerc
 ## Data Source
 
 Brazilian E-Commerce Public Dataset by Olist (Kaggle).  
-For details on table usage, data cleaning, and any import notes, see [`docs/dataset_notes.md`](docs/dataset_notes.md).
+For details on table usage, data cleaning, and any import notes, see [`data/dataset_notes.md`](data/dataset_notes.md).
