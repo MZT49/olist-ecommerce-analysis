@@ -114,7 +114,7 @@ olist-ecommerce-analysis/
 ├── image/  
 │   └── (6 visual screenshots)  
 └── data/  
-    ├── (9 CSVs or just the relevant ones)  
+    ├── (9 CSVs)  
     └── dataset_notes.md
 
 
